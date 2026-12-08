@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="JUENE VALET — premium mobile car valeting. We come to you.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles.css">
+  <title>JUENE VALET | Premium Mobile Valeting</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="JUENE VALET home"><span>JUENE</span><small>VALET</small></a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="#services">Services</a><a href="#booking">Book</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">PREMIUM MOBILE CAR VALETING · IRELAND</p>
+        <h1>Exceptional care.<br><em>Delivered to you.</em></h1>
+        <p class="hero-copy">A considered clean for the cars you care about. We come to your home or workplace.</p>
+        <div class="hero-actions"><a class="button gold" href="#booking">Book your valet</a><a class="text-link" href="#services">Explore services <span>↗</span></a></div>
+      </div>
+      <div class="hero-mark"><span>JV</span><small>THE JUENE STANDARD</small></div>
+      <div class="hero-foot"><span>01 — MOBILE VALETING</span><span>WE COME TO YOU</span></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <p class="eyebrow">THE JUENE EXPERIENCE</p>
+      <h2>More than a wash.<br><em>A proper refresh.</em></h2>
+      <p class="muted narrow">Professional mobile valeting with care in every detail. Choose your service, tell us where you are, and we’ll arrange a visit.</p>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading"><div><p class="eyebrow">OUR SERVICES</p><h2>Choose your <em>finish.</em></h2></div><p class="muted">Straightforward services.<br>Careful results.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-no">01 / INTERIOR</div><h3>Mini Valet</h3><p class="price">€50</p><p class="muted">A tidy refresh for your cabin, with dashboard and interior surfaces cleaned.</p><button class="choose-service" data-service="Mini Valet">Choose Mini Valet <span>↗</span></button></article>
+        <article class="service-card featured"><div class="service-no">02 / INTERIOR + EXTERIOR</div><h3>Full Valet</h3><p class="price">€100</p><p class="muted">A complete refresh inside and out, including tyres, windows, surfaces, odour treatment, fragrance and wax.</p><button class="choose-service" data-service="Full Valet">Choose Full Valet <span>↗</span></button></article>
+        <article class="service-card"><div class="service-no">03 / ADD-ON</div><h3>Glaco Rain Repellent</h3><p class="price">€15</p><p class="muted">A hydrophobic glass treatment to help water bead and clear from your windscreen.</p><button class="choose-service" data-service="Full Valet" data-addon="Glaco Rain Repellent">Add to booking <span>↗</span></button></article>
+      </div>
+      <p class="fineprint">Prices shown in EUR. Final availability and appointment details are confirmed by the JUENE VALET team.</p>
+    </section>
+
+    <section class="booking section" id="booking">
+      <div class="section-heading"><div><p class="eyebrow">MAKE AN ENQUIRY</p><h2>Book your <em>valet.</em></h2></div><p class="muted">We travel to you.<br>Enter your service address below.</p></div>
+      <form id="bookingForm">
+        <div class="form-grid">
+          <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+          <label>Phone number<input name="phone" required autocomplete="tel" placeholder="Your mobile number"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+          <label>Vehicle<input name="vehicle" required placeholder="e.g. BMW 3 Series"></label>
+          <label>Registration<input name="registration" placeholder="Vehicle registration"></label>
+          <label>Service<select name="service" id="serviceSelect" required><option value="Mini Valet">Mini Valet — €50</option><option value="Full Valet">Full Valet — €100</option></select></label>
+          <label>Add-on<select name="addon" id="addonSelect"><option value="None">No add-on</option><option value="Glaco Rain Repellent">Glaco Rain Repellent — €15</option></select></label>
+          <label>Preferred date<input name="date" type="date" required></label>
+          <label>Preferred time<select name="time"><option>Morning</option><option>Afternoon</option><option>Flexible</option></select></label>
+          <label class="wide">Service address / Eircode<input name="address" required autocomplete="street-address" placeholder="Where should we come?"></label>
+          <label class="wide">Anything else? <textarea name="notes" rows="3" placeholder="Extra details about the vehicle or booking"></textarea></label>
+        </div>
+        <div class="booking-bottom"><div><span class="muted">Estimated total</span><strong id="total">€50</strong></div><button class="button gold" type="submit">Send booking enquiry</button></div>
+        <p class="fineprint">Demo version: this form saves enquiries in this browser only. It does not yet send them to the business or confirm an appointment.</p>
+      </form>
+      <div id="confirmation" class="confirmation" hidden></div>
+    </section>
+
+    <section class="contact section" id="contact"><p class="eyebrow">LET’S GET YOUR CAR LOOKING ITS BEST</p><h2>Care that comes <em>to you.</em></h2><p class="muted">For enquiries, contact the JUENE VALET team.</p><a class="button outline" href="tel:+353852622647">Call 085 262 2647</a><a class="button outline" href="https://wa.me/353852622647" target="_blank" rel="noopener">WhatsApp us</a></section>
+  </main>
+  <footer><a class="brand" href="#home"><span>JUENE</span><small>VALET</small></a><span>© <span id="year"></span> JUENE VALET · MOBILE VALETING</span><a href="#home">Back to top ↑</a></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
